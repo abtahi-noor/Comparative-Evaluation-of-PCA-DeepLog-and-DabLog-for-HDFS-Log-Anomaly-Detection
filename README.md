@@ -30,7 +30,7 @@ We use **HDFS_v1 (SOSP 2009)** from [Loghub](https://github.com/logpai/loghub/tr
 | File | Model | Purpose |
 | --- | --- | --- |
 | [`PCA_HDFS.ipynb`](PCA_HDFS.ipynb) | PCA on event-count vectors | TF-IDF weighting, principal-component residual scores, and Q-statistic / validation-tuned thresholds. |
-| [`Deeplog_HDFS.ipynb`](Deeplog_HDFS.ipynb) | DeepLog-style LSTM | Next-event prediction from the preceding 10 event keys with Top-K anomaly detection. |
+| [`DeepLog_HDFS.ipynb`](DeepLog_HDFS.ipynb) | DeepLog-style LSTM | Next-event prediction from the preceding 10 event keys with Top-K anomaly detection. |
 | [`Dablog_HDFS.ipynb`](Dablog_HDFS.ipynb) | DabLog LSTM autoencoder | Sequence-window reconstruction with Top-K anomaly detection. |
 
 ## Methods
